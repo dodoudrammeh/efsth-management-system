@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+.card-box {
+  @apply bg-white rounded-xl shadow-md overflow-hidden grid;
+}
+.animation {
+  @apply duration-500 hover:scale-110 bg-amber-500;
+}
+.stars-box {
+  @apply bg-amber-50 rounded-xl p-6 text-center shadow-sm;
+}
+/* why  my  group  is not going */

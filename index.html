@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Edward Francis Small Teaching Hospital</title>
+    <link rel="stylesheet" href="src/style.css" />
+    <script>
+      let select = (element) => document.querySelector(element);
+      let clickToggle = select("#clickToggle");
+      function toggleMenu() {
+        document.getElementById("mobileMenu").classList.toggle("hidden");
+      }
+    </script>
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+    </style>
+  </head>
+  <body class="bg-gray-50">
+    <!-- NAVIGATION -->
+    <header class="bg-blue-900 text-white fixed w-full z-50 shadow">
+      <div class="container mx-auto flex justify-between items-center p-4">
+        <h1 class="text-lg md:text-xl font-bold">EFSTH</h1>
+        <nav class="hidden md:flex space-x-6">
+          <a href="#home" class="hover:text-yellow-400">Home</a>
+          <a href="#services" class="hover:text-yellow-400">Services</a>
+          <a href="#team" class="hover:text-yellow-400">Team</a>
+          <a href="#testimonials" class="hover:text-yellow-400">Testimonials</a>
+          <a href="#news" class="hover:text-yellow-400">News</a>
+          <a href="#contact" class="hover:text-yellow-400">Contact</a>
+        </nav>
+        <button
+          class="md:hidden text-2xl"
+          id="clickToggle"
+          onclick="toggleMenu()"
+        >
+          ☰
+        </button>
+      </div>
+      <div id="mobileMenu" class="hidden md:hidden bg-blue-800 p-4 space-y-3">
+        <a href="#home" class="block">Home</a>
+        <a href="#services" class="block">Services</a>
+        <a href="#team" class="block">Team</a>
+        <a href="#testimonials" class="block">Testimonials</a>
+        <a href="#news" class="block">News</a>
+        <a href="#contact" class="block">Contact</a>
+      </div>
+    </header>
+    <div class="pt-20"></div>
+
+    <!-- HERO -->
+    <section id="home" class="bg-blue-700 text-white text-center py-28 px-6">
+      <h2 class="text-4xl md:text-5xl font-bold mb-6">
+        Excellence in Healthcare & Education
+      </h2>
+      <p class="text-lg mb-8 max-w-2xl mx-auto">
+        Edward Francis Small Teaching Hospital provides world-class care,
+        training the next generation of healthcare professionals.
+      </p>
+      <a
+        href="#contact"
+        class="bg-yellow-400 text-blue-900 px-8 py-3 rounded-lg font-semibold hover:bg-yellow-300 transition"
+      >
+        Book Appointment
+      </a>
+    </section>
+
+    <!-- SERVICES / DEPARTMENTS -->
+    <section id="services" class="py-20 px-6">
+      <div class="container mx-auto">
+        <h3 class="text-3xl font-bold text-blue-900 text-center mb-12">
+          Our Services
+        </h3>
+        <div class="grid md:grid-cols-3 lg:grid-cols-4 gap-8">
+          <div
+            class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition text-center"
+          >
+            <div class="mb-4 bg-blue-100 p-4 inline-block rounded-full">
+              <span class="text-blue-900 font-bold">🚨</span>
+            </div>
+            <h4 class="text-xl font-semibold mb-2">Emergency Care</h4>
+            <p>24/7 rapid response for urgent medical care.</p>
+          </div>
+          <div
+            class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition text-center"
+          >
+            <div class="mb-4 bg-blue-100 p-4 inline-block rounded-full">
+              <span class="text-blue-900 font-bold">🔬</span>
+            </div>
+            <h4 class="text-xl font-semibold mb-2">Laboratory</h4>
+            <p>Advanced diagnostics with expert technicians.</p>
+          </div>
+          <div
+            class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition text-center"
+          >
+            <div class="mb-4 bg-blue-100 p-4 inline-block rounded-full">
+              <span class="text-blue-900 font-bold">🩺</span>
+            </div>
+            <h4 class="text-xl font-semibold mb-2">General Medicine</h4>
+            <p>Comprehensive adult care and disease management.</p>
+          </div>
+          <div
+            class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition text-center"
+          >
+            <div class="mb-4 bg-blue-100 p-4 inline-block rounded-full">
+              <span class="text-blue-900 font-bold">👶</span>
+            </div>
+            <h4 class="text-xl font-semibold mb-2">Pediatrics</h4>
+            <p>Child health services and development care.</p>
+          </div>
+          <div
+            class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition text-center"
+          >
+            <div class="mb-4 bg-blue-100 p-4 inline-block rounded-full">
+              <span class="text-blue-900 font-bold">⚕️</span>
+            </div>
+            <h4 class="text-xl font-semibold mb-2">Surgery</h4>
+            <p>Modern surgical procedures for all specialties.</p>
+          </div>
+          <div
+            class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition text-center"
+          >
+            <div class="mb-4 bg-blue-100 p-4 inline-block rounded-full">
+              <span class="text-blue-900 font-bold">🩻</span>
+            </div>
+            <h4 class="text-xl font-semibold mb-2">Radiology</h4>
+            <p>High-tech imaging and diagnostic services.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EMERGENCY / CTA -->
+    <section class="bg-yellow-400 text-blue-900 py-16 text-center px-6">
+      <h3 class="text-3xl font-bold mb-4">Need Urgent Care?</h3>
+      <p class="mb-6">Call us immediately for emergency medical attention.</p>
+      <a
+        href="tel:+2202449020"
+        class="bg-blue-900 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-800 transition"
+      >
+        Call Now
+      </a>
+    </section>
+
+    <!-- TEAM / DOCTORS -->
+    <section id="team" class="py-20 px-6">
+      <div class="container mx-auto">
+        <h3 class="text-3xl font-bold text-blue-900 text-center mb-12">
+          Our Team
+        </h3>
+        <div class="grid md:grid-cols-3 gap-8">
+          <div
+            class="bg-white p-6 rounded-lg shadow text-center hover:shadow-lg transition"
+          >
+            <div class="bg-gray-200 h-32 w-32 mx-auto rounded-full mb-4"></div>
+            <h4 class="font-bold text-lg">Dr. John Doe</h4>
+            <p class="text-gray-600">Chief Medical Director</p>
+          </div>
+          <div
+            class="bg-white p-6 rounded-lg shadow text-center hover:shadow-lg transition"
+          >
+            <div class="bg-gray-200 h-32 w-32 mx-auto rounded-full mb-4"></div>
+            <h4 class="font-bold text-lg">Dr. Aisha Bah</h4>
+            <p class="text-gray-600">Deputy Director</p>
+          </div>
+          <div
+            class="bg-white p-6 rounded-lg shadow text-center hover:shadow-lg transition"
+          >
+            <div class="bg-gray-200 h-32 w-32 mx-auto rounded-full mb-4"></div>
+            <h4 class="font-bold text-lg">Mrs. Fatou Jobe</h4>
+            <p class="text-gray-600">Chief Matron</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" class="bg-gray-100 py-20 px-6">
+      <div class="container mx-auto">
+        <h3 class="text-3xl font-bold text-blue-900 text-center mb-12">
+          Patient Testimonials
+        </h3>
+        <div class="grid md:grid-cols-3 gap-8">
+          <div
+            class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition"
+          >
+            <p class="mb-4">
+              "EFSTH provided excellent care and the staff were very
+              professional."
+            </p>
+            <h4 class="font-bold">– Mariama S.</h4>
+          </div>
+          <div
+            class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition"
+          >
+            <p class="mb-4">
+              "Highly recommend the pediatric team. My child was treated
+              wonderfully."
+            </p>
+            <h4 class="font-bold">– Lamin C.</h4>
+          </div>
+          <div
+            class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition"
+          >
+            <p class="mb-4">
+              "Great surgical team. I felt safe and well cared for."
+            </p>
+            <h4 class="font-bold">– Fatou J.</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWS / EVENTS -->
+    <section id="news" class="py-20 px-6">
+      <div class="container mx-auto">
+        <h3 class="text-3xl font-bold text-blue-900 text-center mb-12">
+          Latest News & Events
+        </h3>
+        <div class="grid md:grid-cols-3 gap-8">
+          <div
+            class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition"
+          >
+            <div class="bg-gray-200 h-40 rounded mb-4"></div>
+            <h4 class="font-bold mb-2">COVID-19 Vaccination Drive</h4>
+            <p class="text-gray-600 text-sm">
+              EFSTH organized a mass vaccination drive for the community.
+            </p>
+          </div>
+          <div
+            class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition"
+          >
+            <div class="bg-gray-200 h-40 rounded mb-4"></div>
+            <h4 class="font-bold mb-2">New Pediatric Wing Opens</h4>
+            <p class="text-gray-600 text-sm">
+              State-of-the-art facilities to enhance child care services.
+            </p>
+          </div>
+          <div
+            class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition"
+          >
+            <div class="bg-gray-200 h-40 rounded mb-4"></div>
+            <h4 class="font-bold mb-2">Annual Health Seminar</h4>
+            <p class="text-gray-600 text-sm">
+              EFSTH hosted medical professionals and researchers for knowledge
+              sharing.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="bg-gray-100 py-20 px-6">
+      <div class="container mx-auto">
+        <h3 class="text-3xl font-bold text-blue-900 text-center mb-12">
+          Contact Us
+        </h3>
+        <form class="bg-white p-8 shadow-lg rounded-lg max-w-xl mx-auto">
+          <div class="mb-4">
+            <label class="block mb-2 font-semibold">Full Name</label>
+            <input type="text" class="w-full border p-3 rounded" required />
+          </div>
+          <div class="mb-4">
+            <label class="block mb-2 font-semibold">Email</label>
+            <input type="email" class="w-full border p-3 rounded" required />
+          </div>
+          <div class="mb-4">
+            <label class="block mb-2 font-semibold">Message</label>
+            <textarea rows="4" class="w-full border p-3 rounded"></textarea>
+          </div>
+          <button
+            class="bg-blue-900 text-white px-6 py-3 rounded w-full hover:bg-blue-700 transition"
+          >
+            Send Message
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-blue-900 text-white text-center py-6">
+      <p>© 2026 Edward Francis Small Teaching Hospital. All rights reserved.</p>
+      <p>Banjul, The Gambia | +220 2449020 | info@efsth.gm</p>
+    </footer>
+  </body>
+</html>
